@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Wedding of Yoyo & Yati</title>
+  <style>
+    body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+    iframe { width: 100%; height: 100%; border: none; }
+  </style>
+</head>
+<body>
+  <iframe id="undanganFrame" allow="autoplay; clipboard-write" src=""></iframe>
+
+  <script>
+    // TEMPEL LINK APPS SCRIPT KAMU DI BAWAH INI (tanpa ?to=...)
+    var scriptUrl = "https://script.google.com/macros/s/AKfycbylh7nPrv2BoZLBzcxVbHJ0SToD2hgI_pf13ZqeGMJopFLGyN_d1npU3SNIOGxhI37Jdw/exec";
+
+    // Supaya nama tamu (?to=Nama) tetap terbaca otomatis!
+    var params = window.location.search;
+    document.getElementById('undanganFrame').src = scriptUrl + params;
+  </script>
+</body>
+</html>
